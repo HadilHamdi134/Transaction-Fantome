@@ -1,3 +1,4 @@
+
 # P3 – Transaction fantôme : fiabilité d'une mini-banque TCP
 
 Sécurité Informatique 3LI – ESSTHS 2026/2027.
@@ -155,3 +156,4 @@ GUIDE_ETAPES_ET_PLAN_DE_TEST.md   guide des étapes, plan de test et préparatio
 - L'arrêt brutal est simulé par `Runtime.halt` (mort immédiate du processus, sans nettoyage). La durabilité face à une vraie coupure de courant repose sur `FileOutputStream.getFD().sync()` ; elle n'a pas été testée sur un arrachage électrique réel.
 - Comptes fixes A et B ; un seul fichier journal sans compactage ; un seul virement à la fois (verrou global, choix de simplicité et de sûreté).
 - Côté client, « aucune réponse » regroupe timeout et connexion coupée par le serveur ; les deux sont consignés `TIMEOUT` dans l'historique.
+# Transaction-Fantome

@@ -1,0 +1,8 @@
+Reprise : 1 ligne(s) de journal, 1 virement(s) OK rejoue(s), SOLDES;A=70;B=80
+En ecoute sur 7000 (panne simulee : aucune)
+[req] SOLDES  ->  SOLDES;A=70;B=80
+[req] VIREMENT;TX_ORION_927;A;B;30  ->  OK;TX_ORION_927
+[req] VIREMENT;TX_ORION_930;A;B;10  ->  OK;TX_ORION_930
+[req] SOLDES  ->  SOLDES;A=60;B=90
+[req] VIREMENT;TX_ORION_927;A;B;35  ->  REFUS_CONFLIT;TX_ORION_927
+[req] SOLDES  ->  SOLDES;A=60;B=90

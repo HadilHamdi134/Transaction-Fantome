@@ -1,0 +1,11 @@
+Controleur independant
+  journal    : logs/avant-journal/journal.log (1 ligne(s))
+  historique : logs/avant-journal/historique.log (2 demande(s), 2 releve(s) de soldes)
+
+[OK    ] 1. Unicite des debits
+[OK    ] 2. Rattachement journal <-> historique
+[OK    ] 3. Soldes recalcules
+[OK    ] 4. Conservation du total (150)
+
+RESULTAT GLOBAL : OK
+

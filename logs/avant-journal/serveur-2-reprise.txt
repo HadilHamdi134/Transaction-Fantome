@@ -1,0 +1,5 @@
+Reprise : 0 ligne(s) de journal, 0 virement(s) OK rejoue(s), SOLDES;A=100;B=50
+En ecoute sur 7000 (panne simulee : aucune)
+[req] SOLDES  ->  SOLDES;A=100;B=50
+[req] VIREMENT;TX010;A;B;10  ->  OK;TX010
+[req] SOLDES  ->  SOLDES;A=90;B=60

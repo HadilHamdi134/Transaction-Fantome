@@ -1,0 +1,3 @@
+Reprise : 0 ligne(s) de journal, 0 virement(s) OK rejoue(s), SOLDES;A=100;B=50
+En ecoute sur 7000 (panne simulee : avant-journal)
+!!! PANNE SIMULEE au point d'arret : avant-journal

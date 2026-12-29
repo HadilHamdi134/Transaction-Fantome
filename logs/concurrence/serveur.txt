@@ -1,0 +1,23 @@
+Reprise : 0 ligne(s) de journal, 0 virement(s) OK rejoue(s), SOLDES;A=100;B=50
+En ecoute sur 7000 (panne simulee : aucune)
+[req] VIREMENT;TX001;A;B;30  ->  OK;TX001
+[req] VIREMENT;TXC01;A;B;1  ->  OK;TXC01
+[req] VIREMENT;TXC14;A;B;1  ->  OK;TXC14
+[req] VIREMENT;TXC12;A;B;1  ->  OK;TXC12
+[req] VIREMENT;TXC17;A;B;1  ->  OK;TXC17
+[req] VIREMENT;TXC15;A;B;1  ->  OK;TXC15
+[req] VIREMENT;TXC05;A;B;1  ->  OK;TXC05
+[req] VIREMENT;TXC09;A;B;1  ->  OK;TXC09
+[req] VIREMENT;TXC11;A;B;1  ->  OK;TXC11
+[req] VIREMENT;TXC08;A;B;1  ->  OK;TXC08
+[req] VIREMENT;TXC04;A;B;1  ->  OK;TXC04
+[req] VIREMENT;TXC03;A;B;1  ->  OK;TXC03
+[req] VIREMENT;TXC10;A;B;1  ->  OK;TXC10
+[req] VIREMENT;TXC02;A;B;1  ->  OK;TXC02
+[req] VIREMENT;TXC13;A;B;1  ->  OK;TXC13
+[req] VIREMENT;TXC18;A;B;1  ->  OK;TXC18
+[req] VIREMENT;TXC06;A;B;1  ->  OK;TXC06
+[req] VIREMENT;TXC16;A;B;1  ->  OK;TXC16
+[req] VIREMENT;TX001;A;B;30  ->  OK;TX001
+[req] VIREMENT;TXC07;A;B;1  ->  OK;TXC07
+[req] SOLDES  ->  SOLDES;A=52;B=98

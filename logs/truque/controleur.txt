@@ -1,0 +1,13 @@
+Controleur independant
+  journal    : logs/truque/journal.log (3 ligne(s))
+  historique : logs/truque/historique.log (4 demande(s), 5 releve(s) de soldes)
+
+[ECHEC ] 1. Unicite des debits
+          - txId TX001 present 2 fois dans le journal
+[OK    ] 2. Rattachement journal <-> historique
+[ECHEC ] 3. Soldes recalcules
+          - recalcule A=40 B=110 mais dernier releve de l'historique A=70 B=80
+[OK    ] 4. Conservation du total (150)
+
+RESULTAT GLOBAL : ECHEC
+

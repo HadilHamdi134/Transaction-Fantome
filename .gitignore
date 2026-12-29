@@ -1,0 +1,3 @@
+# traces produites par un lancement a la racine (hors logs/ qui contient les exemples fournis)
+/journal.log
+/historique.log
